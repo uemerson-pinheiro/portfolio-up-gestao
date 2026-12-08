@@ -738,9 +738,105 @@
     line-height: 1.7;
   }
 
+  /* ── INDICADORES (PORTARIA GM/MS 3.493/2024) ── */
+  .ind-block { margin-bottom: 40px; }
+
+  .ind-block-head {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .ind-block-head h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .ind-block-head span { font-size: 13px; color: var(--text-muted); }
+
+  .ind-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+
+  .ind-card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  .ind-card-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .ind-code {
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--brand-dark);
+    background: var(--brand-cyan);
+    border-radius: 6px;
+    padding: 3px 8px;
+    flex-shrink: 0;
+  }
+
+  .ind-card h4 {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .ind-target { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+
+  .ind-card ul { list-style: none; }
+
+  .ind-card ul li {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    padding: 5px 0;
+    display: flex;
+    gap: 8px;
+    border-top: 1px solid rgba(41,182,246,0.08);
+  }
+
+  .ind-card ul li b { color: var(--brand-gold); font-weight: 600; flex-shrink: 0; }
+
+  .ind-card ul li em { color: var(--accent-green); font-style: normal; margin-left: auto; padding-left: 8px; white-space: nowrap; }
+
+  .ind-card.simple { padding: 16px 20px; }
+  .ind-card.simple .ind-card-head { margin-bottom: 0; }
+
+  .ind-block.esb .ind-code { background: var(--brand-gold); }
+  .ind-block.emulti .ind-code { background: var(--accent-green); }
+
+  .ind-params {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 12px;
+  }
+
+  .ind-source { font-size: 12px; color: var(--text-muted); margin-top: -16px; margin-bottom: 40px; }
+
   /* ── RESPONSIVE ── */
   @media (max-width: 768px) {
     .two-col, .training-grid, .crm-feature-grid { grid-template-columns: 1fr; }
+    .ind-grid { grid-template-columns: 1fr; }
     nav { padding: 12px 20px; }
     .nav-links { display: none; }
     section { padding: 60px 20px; }
@@ -808,7 +904,7 @@
   <div class="section-tag"> -- -- -- </div>
   <h2 class="section-title">Monitoramento dos <em>Indicadores de Saúde</em></h2>
   <p class="section-desc">
-    Monitoramento em tempo real de todos os indicadores preconizados pelo Ministério da Saúde para a Atenção Básica, com acompanhamento por unidade, equipe e ACS — incluindo geolocalização das visitas domiciliares.
+    Monitoramento em tempo real dos <strong style="color:var(--text-light)">15 indicadores do Componente de Qualidade</strong> do novo modelo de cofinanciamento federal da Atenção Primária, instituído pela <strong style="color:var(--text-light)">Portaria GM/MS nº 3.493/2024</strong>, com acompanhamento por unidade, equipe e ACS — incluindo geolocalização das visitas domiciliares.
   </p>
 
   <!-- Dashboard Mockup -->
@@ -822,90 +918,242 @@
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
             <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#29b6f6" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="30"/>
-            <text x="40" y="38" text-anchor="middle" fill="#29b6f6" font-size="11" font-weight="700" font-family="Syne,sans-serif">93%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#00e5a0" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="20"/>
+            <text x="40" y="38" text-anchor="middle" fill="#00e5a0" font-size="11" font-weight="700" font-family="Syne,sans-serif">82%</text>
           </svg>
-          <div class="gauge-label">Pré-Natal<br>Sífilis & HIV</div>
+          <div class="gauge-label">C2 · Desenvolvimento<br>Infantil</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
             <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#f5c400" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="50"/>
-            <text x="40" y="38" text-anchor="middle" fill="#f5c400" font-size="11" font-weight="700" font-family="Syne,sans-serif">79%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#29b6f6" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="32"/>
+            <text x="40" y="38" text-anchor="middle" fill="#29b6f6" font-size="11" font-weight="700" font-family="Syne,sans-serif">71%</text>
           </svg>
-          <div class="gauge-label">Polio &<br>Pentavalente</div>
-        </div>
-        <div class="gauge-item">
-          <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#00e5a0" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="55"/>
-            <text x="40" y="38" text-anchor="middle" fill="#00e5a0" font-size="11" font-weight="700" font-family="Syne,sans-serif">60%</text>
-          </svg>
-          <div class="gauge-label">Hipertensão<br>PA Aferida</div>
-        </div>
-        <div class="gauge-item">
-          <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#29b6f6" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="45"/>
-            <text x="40" y="38" text-anchor="middle" fill="#29b6f6" font-size="11" font-weight="700" font-family="Syne,sans-serif">78%</text>
-          </svg>
-          <div class="gauge-label">Gestantes<br>Saúde Bucal</div>
-        </div>
-        <div class="gauge-item">
-          <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#ff8c42" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="65"/>
-            <text x="40" y="38" text-anchor="middle" fill="#ff8c42" font-size="11" font-weight="700" font-family="Syne,sans-serif">53%</text>
-          </svg>
-          <div class="gauge-label">Pré-Natal<br>6 Consultas</div>
+          <div class="gauge-label">C3 · Gestante<br>e Puérpera</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
             <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
             <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#f5c400" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="57"/>
-            <text x="40" y="38" text-anchor="middle" fill="#f5c400" font-size="11" font-weight="700" font-family="Syne,sans-serif">52%</text>
+            <text x="40" y="38" text-anchor="middle" fill="#f5c400" font-size="11" font-weight="700" font-family="Syne,sans-serif">48%</text>
           </svg>
-          <div class="gauge-label">Diabetes<br>Hemoglobina</div>
+          <div class="gauge-label">C4 · Pessoa com<br>Diabetes</div>
+        </div>
+        <div class="gauge-item">
+          <svg viewBox="0 0 80 50">
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#00e5a0" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="24"/>
+            <text x="40" y="38" text-anchor="middle" fill="#00e5a0" font-size="11" font-weight="700" font-family="Syne,sans-serif">78%</text>
+          </svg>
+          <div class="gauge-label">C5 · Pessoa com<br>Hipertensão</div>
+        </div>
+        <div class="gauge-item">
+          <svg viewBox="0 0 80 50">
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#29b6f6" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="41"/>
+            <text x="40" y="38" text-anchor="middle" fill="#29b6f6" font-size="11" font-weight="700" font-family="Syne,sans-serif">63%</text>
+          </svg>
+          <div class="gauge-label">C6 · Pessoa<br>Idosa</div>
+        </div>
+        <div class="gauge-item">
+          <svg viewBox="0 0 80 50">
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#f5c400" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="67"/>
+            <text x="40" y="38" text-anchor="middle" fill="#f5c400" font-size="11" font-weight="700" font-family="Syne,sans-serif">39%</text>
+          </svg>
+          <div class="gauge-label">C7 · Mulher na<br>Prevenção do Câncer</div>
         </div>
       </div>
 
-      <!-- Ranking de Equipes (bar chart) -->
+      <!-- Classificação das Equipes (bar chart) -->
       <div class="bar-chart">
-        <div class="bar-chart-title">🏆 Ranking de Desempenho por Equipe</div>
+        <div class="bar-chart-title">🏆 Classificação das Equipes — Componente de Qualidade</div>
         <div class="bar-row">
           <div class="bar-label">EQ 01</div>
-          <div class="bar-track"><div class="bar-fill" style="width:93%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
-          <div class="bar-pct">793 pts</div>
-        </div>
-        <div class="bar-row">
-          <div class="bar-label">EQ 07</div>
-          <div class="bar-track"><div class="bar-fill" style="width:82%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
-          <div class="bar-pct">689 pts</div>
+          <div class="bar-track"><div class="bar-fill" style="width:88%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
+          <div class="bar-pct" style="width:60px;color:#00e5a0">Ótimo</div>
         </div>
         <div class="bar-row">
           <div class="bar-label">EQ 03</div>
-          <div class="bar-track"><div class="bar-fill" style="width:84%;background:linear-gradient(90deg,#f5c400,#ff8c42)"></div></div>
-          <div class="bar-pct">706 pts</div>
+          <div class="bar-track"><div class="bar-fill" style="width:79%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
+          <div class="bar-pct" style="width:60px;color:#00e5a0">Ótimo</div>
         </div>
         <div class="bar-row">
-          <div class="bar-label">EQ 04</div>
-          <div class="bar-track"><div class="bar-fill" style="width:66%;background:linear-gradient(90deg,#f5c400,#ff8c42)"></div></div>
-          <div class="bar-pct">559 pts</div>
+          <div class="bar-label">EQ 07</div>
+          <div class="bar-track"><div class="bar-fill" style="width:68%;background:linear-gradient(90deg,#29b6f6,#0a6fc2)"></div></div>
+          <div class="bar-pct" style="width:60px">Bom</div>
         </div>
         <div class="bar-row">
           <div class="bar-label">EQ 10</div>
-          <div class="bar-track"><div class="bar-fill" style="width:70%;background:linear-gradient(90deg,#29b6f6,#0a6fc2)"></div></div>
-          <div class="bar-pct">593 pts</div>
+          <div class="bar-track"><div class="bar-fill" style="width:57%;background:linear-gradient(90deg,#29b6f6,#0a6fc2)"></div></div>
+          <div class="bar-pct" style="width:60px">Bom</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">EQ 04</div>
+          <div class="bar-track"><div class="bar-fill" style="width:44%;background:linear-gradient(90deg,#f5c400,#ff8c42)"></div></div>
+          <div class="bar-pct" style="width:60px;color:#f5c400">Suficiente</div>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- Indicadores do Componente de Qualidade — Portaria GM/MS nº 3.493/2024 -->
+  <div class="stat-cards">
+    <div class="stat-card">
+      <div class="stat-number" style="color:var(--brand-cyan)">15</div>
+      <div class="stat-desc">Indicadores no Componente de Qualidade</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" style="color:var(--brand-cyan)">7</div>
+      <div class="stat-desc">eSF / eAP — Saúde da Família e Atenção Primária</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" style="color:var(--brand-gold)">6</div>
+      <div class="stat-desc">eSB — Saúde Bucal</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" style="color:var(--accent-green)">2</div>
+      <div class="stat-desc">eMulti — Equipes Multiprofissionais</div>
+    </div>
+  </div>
+
+  <!-- Bloco 1: eSF / eAP -->
+  <div class="ind-block">
+    <div class="ind-block-head">
+      <h3>Bloco 1 · eSF e eAP</h3>
+      <span>7 indicadores · boas práticas pontuadas por pessoa vinculada (0 a 100)</span>
+    </div>
+    <div class="ind-grid">
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C1</span><h4>Mais Acesso à Atenção Primária à Saúde</h4></div>
+        <p class="ind-target">Proporção de atendimentos de demanda programada (consulta agendada programada, cuidado continuado e consulta agendada) sobre o total de atendimentos.</p>
+        <div class="ind-params">
+          <span class="tag green">Ótimo &gt; 50 e ≤ 70</span>
+          <span class="tag">Bom &gt; 30 e ≤ 50</span>
+          <span class="tag gold">Suficiente &gt; 10 e ≤ 30</span>
+          <span class="tag" style="color:var(--accent-orange);border-color:rgba(255,140,66,0.3);background:rgba(255,140,66,0.1)">Regular ≤ 10 ou &gt; 70</span>
+        </div>
+      </div>
+
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C2</span><h4>Cuidado no Desenvolvimento Infantil</h4></div>
+        <p class="ind-target">Crianças até 2 anos de vida vinculadas à equipe.</p>
+        <ul>
+          <li><b>A</b>1ª consulta presencial (médico/enfermeiro) até o 30º dia de vida<em>20 pts</em></li>
+          <li><b>B</b>Pelo menos 9 consultas presenciais ou remotas até 2 anos<em>20 pts</em></li>
+          <li><b>C</b>Pelo menos 9 registros simultâneos de peso e altura até 2 anos<em>20 pts</em></li>
+          <li><b>D</b>2 visitas do ACS/TACS: até 30 dias e até 6 meses de vida<em>20 pts</em></li>
+          <li><b>E</b>Vacinas DTP, hepatite B, Hib, pólio, tríplice viral e pneumocócica com todas as doses<em>20 pts</em></li>
+        </ul>
+      </div>
+
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C3</span><h4>Cuidado da Gestante e da Puérpera</h4></div>
+        <p class="ind-target">Gestantes e puérperas vinculadas à equipe, a cada gestação.</p>
+        <ul>
+          <li><b>A</b>1ª consulta (médico/enfermeiro) até a 12ª semana de gestação<em>10 pts</em></li>
+          <li><b>B</b>Pelo menos 7 consultas presenciais ou remotas na gestação<em>9 pts</em></li>
+          <li><b>C</b>Pelo menos 7 aferições de pressão arterial<em>9 pts</em></li>
+          <li><b>D</b>Pelo menos 7 registros simultâneos de peso e altura<em>9 pts</em></li>
+          <li><b>E</b>Pelo menos 3 visitas do ACS/TACS após a 1ª consulta<em>9 pts</em></li>
+          <li><b>F</b>Vacina dTpa a partir da 20ª semana<em>9 pts</em></li>
+          <li><b>G</b>Testes/exames de sífilis, HIV e hepatites B e C no 1º trimestre<em>9 pts</em></li>
+          <li><b>H</b>Testes/exames de sífilis e HIV no 3º trimestre<em>9 pts</em></li>
+          <li><b>I</b>Pelo menos 1 consulta no puerpério<em>9 pts</em></li>
+          <li><b>J</b>Pelo menos 1 visita do ACS/TACS no puerpério<em>9 pts</em></li>
+          <li><b>K</b>Pelo menos 1 atividade em saúde bucal na gestação<em>9 pts</em></li>
+        </ul>
+      </div>
+
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C4</span><h4>Cuidado da Pessoa com Diabetes Mellitus</h4></div>
+        <p class="ind-target">Pessoas com diabetes vinculadas à equipe.</p>
+        <ul>
+          <li><b>A</b>Consulta presencial ou remota nos últimos 6 meses<em>20 pts</em></li>
+          <li><b>B</b>Aferição de pressão arterial nos últimos 6 meses<em>15 pts</em></li>
+          <li><b>C</b>Registro simultâneo de peso e altura nos últimos 12 meses<em>15 pts</em></li>
+          <li><b>D</b>2 visitas do ACS/TACS (intervalo mín. 30 dias) em 12 meses<em>20 pts</em></li>
+          <li><b>E</b>Hemoglobina glicada solicitada ou avaliada em 12 meses<em>15 pts</em></li>
+          <li><b>F</b>Avaliação dos pés nos últimos 12 meses<em>15 pts</em></li>
+        </ul>
+      </div>
+
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C5</span><h4>Cuidado da Pessoa com Hipertensão Arterial</h4></div>
+        <p class="ind-target">Pessoas com hipertensão vinculadas à equipe.</p>
+        <ul>
+          <li><b>A</b>Consulta presencial ou remota nos últimos 6 meses<em>25 pts</em></li>
+          <li><b>B</b>Aferição de pressão arterial nos últimos 6 meses<em>25 pts</em></li>
+          <li><b>C</b>Registro simultâneo de peso e altura nos últimos 12 meses<em>25 pts</em></li>
+          <li><b>D</b>2 visitas do ACS/TACS (intervalo mín. 30 dias) em 12 meses<em>25 pts</em></li>
+        </ul>
+      </div>
+
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C6</span><h4>Cuidado da Pessoa Idosa</h4></div>
+        <p class="ind-target">Pessoas com 60 anos ou mais vinculadas à equipe.</p>
+        <ul>
+          <li><b>A</b>Consulta presencial ou remota nos últimos 12 meses<em>25 pts</em></li>
+          <li><b>B</b>Registro simultâneo de peso e altura nos últimos 12 meses<em>25 pts</em></li>
+          <li><b>C</b>2 visitas do ACS/TACS (intervalo mín. 30 dias) em 12 meses<em>25 pts</em></li>
+          <li><b>D</b>1 dose da vacina contra influenza nos últimos 12 meses<em>25 pts</em></li>
+        </ul>
+      </div>
+
+      <div class="ind-card">
+        <div class="ind-card-head"><span class="ind-code">C7</span><h4>Cuidado da Mulher na Prevenção do Câncer</h4></div>
+        <p class="ind-target">Mulheres e homens transgênero, conforme a faixa etária de cada boa prática.</p>
+        <ul>
+          <li><b>A</b>Rastreamento do câncer do colo do útero (25 a 64 anos) em 36 meses — 60 meses para teste molecular de HPV<em>20 pts</em></li>
+          <li><b>B</b>Pelo menos 1 dose da vacina HPV (meninas de 9 a 14 anos)<em>30 pts</em></li>
+          <li><b>C</b>Atendimento em saúde sexual e reprodutiva (14 a 69 anos) em 12 meses<em>30 pts</em></li>
+          <li><b>D</b>Rastreamento do câncer de mama (50 a 69 anos) em 24 meses<em>20 pts</em></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ind-params">
+      <span>Parâmetros de C2 a C7:</span>
+      <span class="tag green">Ótimo &gt; 75</span>
+      <span class="tag">Bom &gt; 50 e ≤ 75</span>
+      <span class="tag gold">Suficiente &gt; 25 e ≤ 50</span>
+      <span class="tag" style="color:var(--accent-orange);border-color:rgba(255,140,66,0.3);background:rgba(255,140,66,0.1)">Regular ≤ 25</span>
+    </div>
+  </div>
+
+  <!-- Bloco 2: eSB -->
+  <div class="ind-block esb">
+    <div class="ind-block-head">
+      <h3>Bloco 2 · Saúde Bucal (eSB)</h3>
+      <span>6 indicadores</span>
+    </div>
+    <div class="ind-grid">
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">1</span><h4>Consulta Odontológica Programada na APS</h4></div></div>
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">2</span><h4>Tratamento Odontológico Concluído</h4></div></div>
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">3</span><h4>Taxa de Exodontias na APS</h4></div></div>
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">4</span><h4>Escovação Supervisionada na APS</h4></div></div>
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">5</span><h4>Procedimentos Odontológicos Preventivos na APS</h4></div></div>
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">6</span><h4>Tratamento Restaurador Atraumático na APS</h4></div></div>
+    </div>
+  </div>
+
+  <!-- Bloco 3: eMulti -->
+  <div class="ind-block emulti">
+    <div class="ind-block-head">
+      <h3>Bloco 3 · Equipes Multiprofissionais (eMulti)</h3>
+      <span>2 indicadores</span>
+    </div>
+    <div class="ind-grid">
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">1</span><h4>Média de Atendimentos da eMulti por Pessoa</h4></div></div>
+      <div class="ind-card simple"><div class="ind-card-head"><span class="ind-code">2</span><h4>Ações Interprofissionais da eMulti na APS</h4></div></div>
+    </div>
+  </div>
+  <p class="ind-source">Fonte: Portaria GM/MS nº 3.493/2024 e notas metodológicas da SAPS/MS para o Componente de Qualidade.</p>
+
   <div class="two-col">
     <div>
       <ul class="feature-list">
         <li>Monitoramento semanal com envio automático de relatórios aos gestores e profissionais de saúde, com identificação dos pacientes que necessitam de busca ativa.</li>
-        <li>Acompanhamento dos novos indicadores de desempenho da Atenção Primária em tempo real por equipe, unidade e município.</li>
+        <li>Acompanhamento dos 15 indicadores do Componente de Qualidade (eSF/eAP, eSB e eMulti) em tempo real por equipe, unidade e município, com a pontuação de cada boa prática e a classificação Ótimo, Bom, Suficiente ou Regular.</li>
         <li>Geolocalização das visitas dos ACS: mapa interativo com visitas realizadas, ausentes e recusadas — em tempo real.</li>
         <li><strong style="color:var(--text-light)">Treinamento de equipes</strong> para registros corretos dos indicadores no e-SUS, garantindo que os dados "subam" corretamente para o Ministério da Saúde.</li>
         <li>Monitoramento dos cadastros do cidadão e domiciliares por unidade e equipe, com alertas de inconsistências.</li>
@@ -913,6 +1161,8 @@
       <div class="tag-list">
         <span class="tag">e-SUS PEC</span>
         <span class="tag">SISAB</span>
+        <span class="tag gold">Portaria GM/MS 3.493/2024</span>
+        <span class="tag">Componente de Qualidade</span>
         <span class="tag">Geolocalização ACS</span>
         <span class="tag gold">Busca Ativa</span>
         <span class="tag green">Tempo Real</span>
