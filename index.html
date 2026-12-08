@@ -4,21 +4,36 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UP Gestão em Saúde — Portfólio de Serviços</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
   :root {
-    --brand-blue: #0a6fc2;
-    --brand-cyan: #29b6f6;
-    --brand-gold: #f5c400;
-    --brand-dark: #061a2e;
-    --brand-mid: #0d2d4f;
-    --brand-surface: #0f3460;
-    --text-light: #e8f4fd;
-    --text-muted: #90b8d8;
-    --accent-green: #00e5a0;
-    --accent-orange: #ff8c42;
-    --glass: rgba(255,255,255,0.05);
-    --glass-border: rgba(41,182,246,0.2);
+    /* Padrão visual UP (o mesmo do portfólio Frotas) */
+    --marca-principal: #1d3b5f;
+    --marca-escura: #12263f;
+    --marca-destaque: #0f8b8d;
+    --marca-destaque-claro: #e3f4f3;
+    --marca-ouro: #f5c400;
+    --texto: #1c2430;
+    --texto-suave: #556274;
+    --fundo: #ffffff;
+    --fundo-alt: #f3f6f9;
+    --borda: #dde4ec;
+    --raio: 12px;
+    --sombra: 0 10px 30px rgba(18, 38, 63, .10);
+    --fonte: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+
+    /* nomes antigos, mantidos para o HTML existente */
+    --brand-blue: #1d6fb8;
+    --brand-cyan: #1d6fb8;
+    --brand-gold: #a67c00;
+    --brand-dark: #12263f;
+    --brand-mid: #e9eef3;
+    --brand-surface: #f3f6f9;
+    --text-light: #1c2430;
+    --text-muted: #556274;
+    --accent-green: #12946b;
+    --accent-orange: #d0651f;
+    --glass: #ffffff;
+    --glass-border: #dde4ec;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -26,7 +41,7 @@
   html { scroll-behavior: smooth; }
 
   body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: var(--fonte);
     background: var(--brand-dark);
     color: var(--text-light);
     overflow-x: hidden;
@@ -38,8 +53,8 @@
     position: fixed;
     inset: 0;
     background-image:
-      linear-gradient(rgba(41,182,246,0.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(41,182,246,0.04) 1px, transparent 1px);
+      linear-gradient(rgba(29,111,184,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(29,111,184,0.04) 1px, transparent 1px);
     background-size: 40px 40px;
     pointer-events: none;
     z-index: 0;
@@ -70,22 +85,22 @@
     background: var(--brand-gold);
     border-radius: 10px;
     display: flex; align-items: center; justify-content: center;
-    font-size: 20px;
+    font-size:20px;
     font-weight: 800;
     color: var(--brand-blue);
-    font-family: 'Syne', sans-serif;
+    font-family: var(--fonte);
   }
 
   .nav-logo-text {
-    font-family: 'Syne', sans-serif;
-    font-size: 16px;
+    font-family: var(--fonte);
+    font-size:16px;
     font-weight: 700;
     color: var(--text-light);
     line-height: 1.2;
   }
 
   .nav-logo-sub {
-    font-size: 11px;
+    font-size:13px;
     color: var(--brand-cyan);
     font-weight: 400;
     letter-spacing: 0.08em;
@@ -102,7 +117,7 @@
   .nav-links a {
     color: var(--text-muted);
     text-decoration: none;
-    font-size: 12px;
+    font-size:14px;
     font-weight: 500;
     padding: 6px 12px;
     border-radius: 20px;
@@ -143,11 +158,11 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: rgba(245,196,0,0.1);
-    border: 1px solid rgba(245,196,0,0.3);
+    background: rgba(166,124,0,0.1);
+    border: 1px solid rgba(166,124,0,0.3);
     border-radius: 30px;
     padding: 8px 20px;
-    font-size: 12px;
+    font-size:14px;
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -159,7 +174,7 @@
   .hero-badge::before {
     content: '●';
     color: var(--brand-gold);
-    font-size: 8px;
+    font-size:8px;
     animation: pulse 2s ease infinite;
   }
 
@@ -169,7 +184,7 @@
   @keyframes fadeIn { from{opacity:0} to{opacity:1} }
 
   .hero h1 {
-    font-family: 'Syne', sans-serif;
+    font-family: var(--fonte);
     font-size: clamp(42px, 7vw, 80px);
     font-weight: 800;
     line-height: 1.05;
@@ -208,15 +223,15 @@
   }
 
   .hero-stat-number {
-    font-family: 'Syne', sans-serif;
-    font-size: 36px;
+    font-family: var(--fonte);
+    font-size:36px;
     font-weight: 800;
     color: var(--brand-cyan);
     display: block;
   }
 
   .hero-stat-label {
-    font-size: 12px;
+    font-size:14px;
     color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -235,7 +250,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-size: 11px;
+    font-size:13px;
     text-transform: uppercase;
     letter-spacing: 0.15em;
     color: var(--brand-cyan);
@@ -252,7 +267,7 @@
   }
 
   .section-title {
-    font-family: 'Syne', sans-serif;
+    font-family: var(--fonte);
     font-size: clamp(28px, 4vw, 44px);
     font-weight: 800;
     line-height: 1.1;
@@ -266,7 +281,7 @@
   }
 
   .section-desc {
-    font-size: 17px;
+    font-size:17px;
     color: var(--text-muted);
     line-height: 1.8;
     max-width: 700px;
@@ -285,8 +300,8 @@
   }
 
   .card:hover {
-    border-color: rgba(41,182,246,0.5);
-    background: rgba(255,255,255,0.08);
+    border-color: rgba(29,111,184,0.5);
+    background: #ffffff;
     transform: translateY(-4px);
     box-shadow: 0 20px 60px rgba(10,111,194,0.2);
   }
@@ -304,11 +319,11 @@
 
   /* ── DASHBOARD MOCKUP ── */
   .dashboard {
-    background: #071e35;
+    background: #f7f9fb;
     border: 1px solid var(--glass-border);
     border-radius: 16px;
     overflow: hidden;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+    box-shadow: 0 30px 80px rgba(18,38,63,0.12);
   }
 
   .dashboard-bar {
@@ -321,12 +336,12 @@
   }
 
   .dot { width: 10px; height: 10px; border-radius: 50%; }
-  .dot.r { background: #ff5f57; }
+  .dot.r { background: #cf3f3a; }
   .dot.y { background: #febc2e; }
   .dot.g { background: #28c840; }
 
   .dashboard-title-bar {
-    font-size: 11px;
+    font-size:13px;
     color: var(--text-muted);
     margin-left: 12px;
     font-weight: 500;
@@ -346,7 +361,7 @@
 
   .gauge-item {
     background: rgba(10,111,194,0.1);
-    border: 1px solid rgba(41,182,246,0.15);
+    border: 1px solid rgba(29,111,184,0.15);
     border-radius: 12px;
     padding: 14px;
     text-align: center;
@@ -355,7 +370,7 @@
   .gauge-item svg { width: 80px; height: 50px; }
 
   .gauge-label {
-    font-size: 9px;
+    font-size:11px;
     color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -364,8 +379,8 @@
   }
 
   .gauge-value {
-    font-family: 'Syne', sans-serif;
-    font-size: 18px;
+    font-family: var(--fonte);
+    font-size:18px;
     font-weight: 800;
     color: var(--brand-cyan);
   }
@@ -373,13 +388,13 @@
   /* ── BAR CHART ── */
   .bar-chart {
     background: rgba(10,111,194,0.06);
-    border: 1px solid rgba(41,182,246,0.15);
+    border: 1px solid rgba(29,111,184,0.15);
     border-radius: 12px;
     padding: 16px;
   }
 
   .bar-chart-title {
-    font-size: 10px;
+    font-size:12px;
     color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.1em;
@@ -394,12 +409,12 @@
     margin-bottom: 8px;
   }
 
-  .bar-label { font-size: 10px; color: var(--text-muted); width: 30px; text-align: right; }
+  .bar-label { font-size:12px; color: var(--text-muted); width: 30px; text-align: right; }
 
   .bar-track {
     flex: 1;
     height: 8px;
-    background: rgba(255,255,255,0.06);
+    background: rgba(29,59,95,0.08);
     border-radius: 4px;
     overflow: hidden;
   }
@@ -410,11 +425,11 @@
     transition: width 1s ease;
   }
 
-  .bar-pct { font-size: 10px; color: var(--brand-cyan); font-weight: 600; width: 38px; }
+  .bar-pct { font-size:12px; color: var(--brand-cyan); font-weight: 600; width: 38px; }
 
   /* ── ACS MAP MOCKUP ── */
   .map-mockup {
-    background: #071e35;
+    background: #f7f9fb;
     border: 1px solid var(--glass-border);
     border-radius: 16px;
     overflow: hidden;
@@ -433,7 +448,7 @@
     display: flex;
     align-items: flex-start;
     gap: 14px;
-    font-size: 15px;
+    font-size:15px;
     color: var(--text-muted);
     line-height: 1.5;
   }
@@ -441,7 +456,7 @@
   .feature-list li::before {
     content: '✦';
     color: var(--brand-cyan);
-    font-size: 12px;
+    font-size:14px;
     flex-shrink: 0;
     margin-top: 3px;
   }
@@ -455,24 +470,24 @@
   }
 
   .tag {
-    background: rgba(41,182,246,0.1);
-    border: 1px solid rgba(41,182,246,0.25);
+    background: rgba(29,111,184,0.1);
+    border: 1px solid rgba(29,111,184,0.25);
     border-radius: 20px;
     padding: 5px 14px;
-    font-size: 12px;
+    font-size:14px;
     color: var(--brand-cyan);
     font-weight: 500;
   }
 
   .tag.gold {
-    background: rgba(245,196,0,0.1);
-    border-color: rgba(245,196,0,0.25);
+    background: rgba(166,124,0,0.1);
+    border-color: rgba(166,124,0,0.25);
     color: var(--brand-gold);
   }
 
   .tag.green {
-    background: rgba(0,229,160,0.1);
-    border-color: rgba(0,229,160,0.25);
+    background: rgba(18,148,107,0.1);
+    border-color: rgba(18,148,107,0.25);
     color: var(--accent-green);
   }
 
@@ -504,27 +519,27 @@
   }
 
   .stat-card:hover {
-    border-color: rgba(41,182,246,0.4);
+    border-color: rgba(29,111,184,0.4);
     transform: translateY(-3px);
   }
 
   .stat-number {
-    font-family: 'Syne', sans-serif;
-    font-size: 36px;
+    font-family: var(--fonte);
+    font-size:36px;
     font-weight: 800;
     line-height: 1;
     margin-bottom: 8px;
   }
 
   .stat-desc {
-    font-size: 12px;
+    font-size:14px;
     color: var(--text-muted);
     line-height: 1.4;
   }
 
   /* ── ABSENTEISM CHART ── */
   .abs-chart {
-    background: #071e35;
+    background: #f7f9fb;
     border: 1px solid var(--glass-border);
     border-radius: 16px;
     padding: 24px;
@@ -547,7 +562,7 @@
   }
 
   .server-card:hover {
-    border-color: rgba(41,182,246,0.4);
+    border-color: rgba(29,111,184,0.4);
     transform: translateY(-3px);
   }
 
@@ -555,20 +570,20 @@
     width: 44px; height: 44px;
     border-radius: 12px;
     display: flex; align-items: center; justify-content: center;
-    font-size: 22px;
+    font-size:22px;
     margin-bottom: 14px;
   }
 
   .server-card h4 {
-    font-family: 'Syne', sans-serif;
-    font-size: 15px;
+    font-family: var(--fonte);
+    font-size:15px;
     font-weight: 700;
     margin-bottom: 6px;
     color: var(--text-light);
   }
 
   .server-card p {
-    font-size: 13px;
+    font-size:15px;
     color: var(--text-muted);
     line-height: 1.5;
   }
@@ -578,7 +593,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 12px;
+    font-size:14px;
     color: var(--accent-green);
     margin-top: 10px;
     font-weight: 500;
@@ -593,8 +608,8 @@
 
   /* ── EXTRA SERVICE (Telemedicina) ── */
   .extra-section {
-    background: linear-gradient(135deg, rgba(10,111,194,0.15), rgba(245,196,0,0.08));
-    border: 1px dashed rgba(245,196,0,0.35);
+    background: linear-gradient(135deg, rgba(10,111,194,0.15), rgba(166,124,0,0.08));
+    border: 1px dashed rgba(166,124,0,0.35);
     border-radius: 24px;
     padding: 48px 40px;
     position: relative;
@@ -606,13 +621,13 @@
     top: -1px; right: 40px;
     background: var(--brand-gold);
     color: var(--brand-dark);
-    font-size: 11px;
+    font-size:13px;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     padding: 6px 18px 8px;
     border-radius: 0 0 12px 12px;
-    font-family: 'Syne', sans-serif;
+    font-family: var(--fonte);
   }
 
   /* ── CRM BOX ── */
@@ -631,11 +646,11 @@
     transition: all 0.3s;
   }
 
-  .crm-feat:hover { border-color: rgba(41,182,246,0.4); }
+  .crm-feat:hover { border-color: rgba(29,111,184,0.4); }
 
-  .crm-feat-icon { font-size: 26px; margin-bottom: 10px; }
-  .crm-feat h5 { font-family: 'Syne', sans-serif; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
-  .crm-feat p { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+  .crm-feat-icon { font-size:26px; margin-bottom: 10px; }
+  .crm-feat h5 { font-family: var(--fonte); font-size:14px; font-weight: 700; margin-bottom: 6px; }
+  .crm-feat p { font-size:14px; color: var(--text-muted); line-height: 1.5; }
 
   /* ── FOOTER ── */
   footer {
@@ -648,8 +663,8 @@
   }
 
   .footer-logo {
-    font-family: 'Syne', sans-serif;
-    font-size: 24px;
+    font-family: var(--fonte);
+    font-size:24px;
     font-weight: 800;
     color: var(--brand-gold);
     margin-bottom: 8px;
@@ -657,7 +672,7 @@
 
   footer p {
     color: var(--text-muted);
-    font-size: 14px;
+    font-size:14px;
     line-height: 1.6;
   }
 
@@ -685,8 +700,8 @@
   }
 
   .training-block h4 {
-    font-family: 'Syne', sans-serif;
-    font-size: 16px;
+    font-family: var(--fonte);
+    font-size:16px;
     font-weight: 700;
     color: var(--brand-cyan);
     margin-bottom: 14px;
@@ -697,7 +712,7 @@
   .training-block ul { list-style: none; }
 
   .training-block ul li {
-    font-size: 13px;
+    font-size:15px;
     color: var(--text-muted);
     padding: 5px 0;
     display: flex;
@@ -708,22 +723,22 @@
   .training-block ul li::before {
     content: '▸';
     color: var(--brand-gold);
-    font-size: 10px;
+    font-size:12px;
     flex-shrink: 0;
   }
 
   /* ── FATURAMENTO BOX ── */
   .fat-box {
-    background: linear-gradient(135deg, rgba(245,196,0,0.08), rgba(10,111,194,0.1));
-    border: 1px solid rgba(245,196,0,0.2);
+    background: linear-gradient(135deg, rgba(166,124,0,0.08), rgba(10,111,194,0.1));
+    border: 1px solid rgba(166,124,0,0.2);
     border-radius: 16px;
     padding: 28px;
     margin-top: 28px;
   }
 
   .fat-box h4 {
-    font-family: 'Syne', sans-serif;
-    font-size: 18px;
+    font-family: var(--fonte);
+    font-size:18px;
     color: var(--brand-gold);
     font-weight: 700;
     margin-bottom: 14px;
@@ -733,7 +748,7 @@
   }
 
   .fat-box p {
-    font-size: 14px;
+    font-size:14px;
     color: var(--text-muted);
     line-height: 1.7;
   }
@@ -752,12 +767,12 @@
   }
 
   .ind-block-head h3 {
-    font-family: 'Syne', sans-serif;
-    font-size: 20px;
+    font-family: var(--fonte);
+    font-size:20px;
     font-weight: 700;
   }
 
-  .ind-block-head span { font-size: 13px; color: var(--text-muted); }
+  .ind-block-head span { font-size:15px; color: var(--text-muted); }
 
   .ind-grid {
     display: grid;
@@ -781,8 +796,8 @@
   }
 
   .ind-code {
-    font-family: 'Syne', sans-serif;
-    font-size: 12px;
+    font-family: var(--fonte);
+    font-size:14px;
     font-weight: 800;
     color: var(--brand-dark);
     background: var(--brand-cyan);
@@ -792,24 +807,24 @@
   }
 
   .ind-card h4 {
-    font-family: 'Syne', sans-serif;
-    font-size: 15px;
+    font-family: var(--fonte);
+    font-size:15px;
     font-weight: 700;
     line-height: 1.3;
   }
 
-  .ind-target { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+  .ind-target { font-size:14px; color: var(--text-muted); margin-bottom: 12px; }
 
   .ind-card ul { list-style: none; }
 
   .ind-card ul li {
-    font-size: 12px;
+    font-size:14px;
     color: var(--text-muted);
     line-height: 1.5;
     padding: 5px 0;
     display: flex;
     gap: 8px;
-    border-top: 1px solid rgba(41,182,246,0.08);
+    border-top: 1px solid rgba(29,111,184,0.08);
   }
 
   .ind-card ul li b { color: var(--brand-gold); font-weight: 600; flex-shrink: 0; }
@@ -826,12 +841,12 @@
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    font-size: 12px;
+    font-size:14px;
     color: var(--text-muted);
     margin-top: 12px;
   }
 
-  .ind-source { font-size: 12px; color: var(--text-muted); margin-top: -16px; margin-bottom: 40px; }
+  .ind-source { font-size:14px; color: var(--text-muted); margin-top: -16px; margin-bottom: 40px; }
 
   /* ── RESPONSIVE ── */
   @media (max-width: 768px) {
@@ -843,6 +858,58 @@
     .hero { padding: 100px 20px 60px; }
     .extra-section { padding: 48px 24px; }
   }
+  /* ══ PADRÃO VISUAL UP (claro) ══ */
+  body { background: var(--fundo); color: var(--texto); font-size: 17px; line-height: 1.6; }
+  body::before { display: none; }
+  h1, h2, h3, h4, h5 { color: var(--marca-escura); }
+  nav { background: rgba(255,255,255,.94); border-bottom: 1px solid var(--borda); }
+  .nav-logo-icon { background: var(--marca-ouro); color: var(--marca-escura); }
+  .nav-logo-sub { color: var(--marca-destaque); }
+  .nav-links a:hover { color: var(--marca-principal); background: var(--fundo-alt); border-color: var(--borda); }
+  .hero { background: linear-gradient(160deg, var(--fundo-alt) 0%, #fff 70%); }
+  .hero-glow { display: none; }
+  .hero-badge { color: #7a5b00; background: #fff7d6; border-color: #f0dc8a; }
+  .hero-badge::before { color: #7a5b00; }
+  .hero h1 { color: var(--marca-escura); }
+  .hero h1 span { background: linear-gradient(135deg, var(--marca-principal), var(--marca-destaque)); -webkit-background-clip: text; background-clip: text; }
+  .hero-stat-number { color: var(--marca-destaque); }
+  .section-tag { color: var(--marca-destaque); }
+  .section-tag::before { background: var(--marca-destaque); }
+  .section-title em { color: var(--marca-destaque); font-style: normal; }
+  .card, .stat-card, .server-card, .crm-feat, .training-block, .ind-card { background: #fff; border: 1px solid var(--borda); box-shadow: var(--sombra); }
+  .card:hover { background: #fff; border-color: var(--marca-destaque); box-shadow: 0 16px 40px rgba(18,38,63,.14); }
+  .dashboard { background: #fff; border: 1px solid var(--borda); box-shadow: var(--sombra); }
+  .dashboard-bar { background: #e9eef3; border-bottom: 1px solid var(--borda); }
+  .gauge-item, .bar-chart { background: var(--fundo-alt); border-color: var(--borda); }
+  .section-divider { background: var(--borda); }
+  .extra-section { background: var(--fundo-alt); border: 1px solid var(--borda); }
+  .extra-badge { background: var(--marca-ouro); color: var(--marca-escura); }
+  .fat-box { background: var(--marca-destaque-claro); border-color: var(--marca-destaque); }
+  .fat-box h4 { color: var(--marca-escura); }
+  .training-block h4 { color: var(--marca-principal); }
+  .ind-code { background: var(--marca-principal); color: #fff; }
+  .ind-block.esb .ind-code { background: #a67c00; color: #fff; }
+  .ind-block.emulti .ind-code { background: #12946b; color: #fff; }
+  .ind-card ul li { border-top-color: var(--borda); color: var(--texto-suave); }
+  .ind-card ul li b { color: var(--marca-destaque); }
+  .ind-card ul li em { color: #12946b; font-weight: 600; }
+  footer { background: var(--marca-escura); color: #c9d5e3; }
+  footer, footer p { color: #c9d5e3; }
+  .footer-logo { color: var(--marca-ouro); }
+  footer .tag { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: #fff; }
+
+  /* Bloco 1 (eSF/eAP): linha 1 = C1+C2 empilhados | C3 | C4; linha 2 = C5 | C6 | C7 */
+  .ind-grid.bloco1 { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .ind-col { display: flex; flex-direction: column; gap: 16px; }
+  .ind-col > .ind-card:last-child { flex: 1; }
+  @media (max-width: 960px) { .ind-grid.bloco1 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .ind-grid.bloco1 { grid-template-columns: 1fr; } }
+  .gauge-item svg { width: 120px; height: 75px; }
+  .bar-label { width: 52px; white-space: nowrap; }
+  .server-grid { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .server-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .server-grid { grid-template-columns: 1fr; } }
+  footer .tag.gold, footer .tag.green { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: #fff; }
 </style>
 </head>
 <body>
@@ -917,49 +984,49 @@
       <div class="gauges-grid">
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#00e5a0" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="20"/>
-            <text x="40" y="38" text-anchor="middle" fill="#00e5a0" font-size="11" font-weight="700" font-family="Syne,sans-serif">82%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(29,59,95,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#12946b" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="20"/>
+            <text x="40" y="44" text-anchor="middle" fill="#12946b" font-size="12" font-weight="700" font-family="Segoe UI, Arial, sans-serif">82%</text>
           </svg>
           <div class="gauge-label">C2 · Desenvolvimento<br>Infantil</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#29b6f6" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="32"/>
-            <text x="40" y="38" text-anchor="middle" fill="#29b6f6" font-size="11" font-weight="700" font-family="Syne,sans-serif">71%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(29,59,95,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#1d6fb8" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="32"/>
+            <text x="40" y="44" text-anchor="middle" fill="#1d6fb8" font-size="12" font-weight="700" font-family="Segoe UI, Arial, sans-serif">71%</text>
           </svg>
           <div class="gauge-label">C3 · Gestante<br>e Puérpera</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#f5c400" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="57"/>
-            <text x="40" y="38" text-anchor="middle" fill="#f5c400" font-size="11" font-weight="700" font-family="Syne,sans-serif">48%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(29,59,95,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#a67c00" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="57"/>
+            <text x="40" y="44" text-anchor="middle" fill="#a67c00" font-size="12" font-weight="700" font-family="Segoe UI, Arial, sans-serif">48%</text>
           </svg>
           <div class="gauge-label">C4 · Pessoa com<br>Diabetes</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#00e5a0" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="24"/>
-            <text x="40" y="38" text-anchor="middle" fill="#00e5a0" font-size="11" font-weight="700" font-family="Syne,sans-serif">78%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(29,59,95,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#12946b" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="24"/>
+            <text x="40" y="44" text-anchor="middle" fill="#12946b" font-size="12" font-weight="700" font-family="Segoe UI, Arial, sans-serif">78%</text>
           </svg>
           <div class="gauge-label">C5 · Pessoa com<br>Hipertensão</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#29b6f6" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="41"/>
-            <text x="40" y="38" text-anchor="middle" fill="#29b6f6" font-size="11" font-weight="700" font-family="Syne,sans-serif">63%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(29,59,95,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#1d6fb8" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="41"/>
+            <text x="40" y="44" text-anchor="middle" fill="#1d6fb8" font-size="12" font-weight="700" font-family="Segoe UI, Arial, sans-serif">63%</text>
           </svg>
           <div class="gauge-label">C6 · Pessoa<br>Idosa</div>
         </div>
         <div class="gauge-item">
           <svg viewBox="0 0 80 50">
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#f5c400" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="67"/>
-            <text x="40" y="38" text-anchor="middle" fill="#f5c400" font-size="11" font-weight="700" font-family="Syne,sans-serif">39%</text>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="rgba(29,59,95,0.1)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M10,45 A35,35,0,0,1,70,45" fill="none" stroke="#a67c00" stroke-width="6" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="67"/>
+            <text x="40" y="44" text-anchor="middle" fill="#a67c00" font-size="12" font-weight="700" font-family="Segoe UI, Arial, sans-serif">39%</text>
           </svg>
           <div class="gauge-label">C7 · Mulher na<br>Prevenção do Câncer</div>
         </div>
@@ -970,28 +1037,28 @@
         <div class="bar-chart-title">🏆 Classificação das Equipes — Componente de Qualidade</div>
         <div class="bar-row">
           <div class="bar-label">EQ 01</div>
-          <div class="bar-track"><div class="bar-fill" style="width:88%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
-          <div class="bar-pct" style="width:60px;color:#00e5a0">Ótimo</div>
+          <div class="bar-track"><div class="bar-fill" style="width:88%;background:linear-gradient(90deg,#1d6fb8,#12946b)"></div></div>
+          <div class="bar-pct" style="width:60px;color:#12946b">Ótimo</div>
         </div>
         <div class="bar-row">
           <div class="bar-label">EQ 03</div>
-          <div class="bar-track"><div class="bar-fill" style="width:79%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
-          <div class="bar-pct" style="width:60px;color:#00e5a0">Ótimo</div>
+          <div class="bar-track"><div class="bar-fill" style="width:79%;background:linear-gradient(90deg,#1d6fb8,#12946b)"></div></div>
+          <div class="bar-pct" style="width:60px;color:#12946b">Ótimo</div>
         </div>
         <div class="bar-row">
           <div class="bar-label">EQ 07</div>
-          <div class="bar-track"><div class="bar-fill" style="width:68%;background:linear-gradient(90deg,#29b6f6,#0a6fc2)"></div></div>
+          <div class="bar-track"><div class="bar-fill" style="width:68%;background:linear-gradient(90deg,#1d6fb8,#0a6fc2)"></div></div>
           <div class="bar-pct" style="width:60px">Bom</div>
         </div>
         <div class="bar-row">
           <div class="bar-label">EQ 10</div>
-          <div class="bar-track"><div class="bar-fill" style="width:57%;background:linear-gradient(90deg,#29b6f6,#0a6fc2)"></div></div>
+          <div class="bar-track"><div class="bar-fill" style="width:57%;background:linear-gradient(90deg,#1d6fb8,#0a6fc2)"></div></div>
           <div class="bar-pct" style="width:60px">Bom</div>
         </div>
         <div class="bar-row">
           <div class="bar-label">EQ 04</div>
-          <div class="bar-track"><div class="bar-fill" style="width:44%;background:linear-gradient(90deg,#f5c400,#ff8c42)"></div></div>
-          <div class="bar-pct" style="width:60px;color:#f5c400">Suficiente</div>
+          <div class="bar-track"><div class="bar-fill" style="width:44%;background:linear-gradient(90deg,#a67c00,#d0651f)"></div></div>
+          <div class="bar-pct" style="width:60px;color:#a67c00">Suficiente</div>
         </div>
       </div>
     </div>
@@ -1023,7 +1090,8 @@
       <h3>Bloco 1 · eSF e eAP</h3>
       <span>7 indicadores · boas práticas pontuadas por pessoa vinculada (0 a 100)</span>
     </div>
-    <div class="ind-grid">
+    <div class="ind-grid bloco1">
+      <div class="ind-col">
       <div class="ind-card">
         <div class="ind-card-head"><span class="ind-code">C1</span><h4>Mais Acesso à Atenção Primária à Saúde</h4></div>
         <p class="ind-target">Proporção de atendimentos de demanda programada (consulta agendada programada, cuidado continuado e consulta agendada) sobre o total de atendimentos.</p>
@@ -1031,7 +1099,7 @@
           <span class="tag green">Ótimo &gt; 50 e ≤ 70</span>
           <span class="tag">Bom &gt; 30 e ≤ 50</span>
           <span class="tag gold">Suficiente &gt; 10 e ≤ 30</span>
-          <span class="tag" style="color:var(--accent-orange);border-color:rgba(255,140,66,0.3);background:rgba(255,140,66,0.1)">Regular ≤ 10 ou &gt; 70</span>
+          <span class="tag" style="color:var(--accent-orange);border-color:rgba(208,101,31,0.3);background:rgba(208,101,31,0.1)">Regular ≤ 10 ou &gt; 70</span>
         </div>
       </div>
 
@@ -1047,6 +1115,7 @@
         </ul>
       </div>
 
+      </div>
       <div class="ind-card">
         <div class="ind-card-head"><span class="ind-code">C3</span><h4>Cuidado da Gestante e da Puérpera</h4></div>
         <p class="ind-target">Gestantes e puérperas vinculadas à equipe, a cada gestação.</p>
@@ -1116,7 +1185,7 @@
       <span class="tag green">Ótimo &gt; 75</span>
       <span class="tag">Bom &gt; 50 e ≤ 75</span>
       <span class="tag gold">Suficiente &gt; 25 e ≤ 50</span>
-      <span class="tag" style="color:var(--accent-orange);border-color:rgba(255,140,66,0.3);background:rgba(255,140,66,0.1)">Regular ≤ 25</span>
+      <span class="tag" style="color:var(--accent-orange);border-color:rgba(208,101,31,0.3);background:rgba(208,101,31,0.1)">Regular ≤ 25</span>
     </div>
   </div>
 
@@ -1175,11 +1244,11 @@
         <span class="dashboard-title-bar">MAPA DAS VISITAS ACS — Geolocalização</span>
       </div>
       <div style="padding:16px;">
-        <div style="display:flex;gap:16px;margin-bottom:12px;font-size:11px;color:var(--text-muted);">
+        <div style="display:flex;gap:16px;margin-bottom:12px;font-size:13px;color:var(--text-muted);">
           <span>🟢 Realizada</span><span>🟡 Ausente</span><span>🔴 Recusada</span>
         </div>
         <!-- SVG Map Representation -->
-        <svg viewBox="0 0 320 200" style="width:100%;border-radius:10px;background:#071e35;">
+        <svg viewBox="0 0 320 200" style="width:100%;border-radius:10px;background:#f7f9fb;">
           <defs>
             <radialGradient id="mapGlow" cx="50%" cy="50%" r="50%">
               <stop offset="0%" style="stop-color:rgba(10,111,194,0.15)"/>
@@ -1188,52 +1257,52 @@
           </defs>
           <rect width="320" height="200" fill="url(#mapGlow)"/>
           <!-- Streets -->
-          <line x1="0" y1="100" x2="320" y2="100" stroke="rgba(41,182,246,0.1)" stroke-width="8"/>
-          <line x1="160" y1="0" x2="160" y2="200" stroke="rgba(41,182,246,0.1)" stroke-width="5"/>
-          <line x1="0" y1="60" x2="320" y2="60" stroke="rgba(41,182,246,0.07)" stroke-width="3"/>
-          <line x1="0" y1="140" x2="320" y2="140" stroke="rgba(41,182,246,0.07)" stroke-width="3"/>
-          <line x1="80" y1="0" x2="80" y2="200" stroke="rgba(41,182,246,0.07)" stroke-width="3"/>
-          <line x1="240" y1="0" x2="240" y2="200" stroke="rgba(41,182,246,0.07)" stroke-width="3"/>
+          <line x1="0" y1="100" x2="320" y2="100" stroke="rgba(29,111,184,0.1)" stroke-width="8"/>
+          <line x1="160" y1="0" x2="160" y2="200" stroke="rgba(29,111,184,0.1)" stroke-width="5"/>
+          <line x1="0" y1="60" x2="320" y2="60" stroke="rgba(29,111,184,0.07)" stroke-width="3"/>
+          <line x1="0" y1="140" x2="320" y2="140" stroke="rgba(29,111,184,0.07)" stroke-width="3"/>
+          <line x1="80" y1="0" x2="80" y2="200" stroke="rgba(29,111,184,0.07)" stroke-width="3"/>
+          <line x1="240" y1="0" x2="240" y2="200" stroke="rgba(29,111,184,0.07)" stroke-width="3"/>
           <!-- Visit dots - green (realized) -->
-          <circle cx="40" cy="40" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="70" cy="55" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="55" cy="80" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="110" cy="35" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="130" cy="70" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="90" cy="120" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="200" cy="45" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="220" cy="80" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="270" cy="55" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="290" cy="90" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="180" cy="130" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="250" cy="150" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="310" cy="160" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="140" cy="160" r="5" fill="#00e5a0" opacity="0.8"/>
-          <circle cx="60" cy="155" r="5" fill="#00e5a0" opacity="0.8"/>
+          <circle cx="40" cy="40" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="70" cy="55" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="55" cy="80" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="110" cy="35" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="130" cy="70" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="90" cy="120" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="200" cy="45" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="220" cy="80" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="270" cy="55" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="290" cy="90" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="180" cy="130" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="250" cy="150" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="310" cy="160" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="140" cy="160" r="5" fill="#12946b" opacity="0.8"/>
+          <circle cx="60" cy="155" r="5" fill="#12946b" opacity="0.8"/>
           <!-- Yellow (absent) -->
-          <circle cx="155" cy="45" r="5" fill="#f5c400" opacity="0.9"/>
-          <circle cx="190" cy="170" r="5" fill="#f5c400" opacity="0.9"/>
-          <circle cx="280" cy="170" r="5" fill="#f5c400" opacity="0.9"/>
+          <circle cx="155" cy="45" r="5" fill="#a67c00" opacity="0.9"/>
+          <circle cx="190" cy="170" r="5" fill="#a67c00" opacity="0.9"/>
+          <circle cx="280" cy="170" r="5" fill="#a67c00" opacity="0.9"/>
           <!-- Red (refused) -->
-          <circle cx="100" cy="170" r="5" fill="#ff5f57" opacity="0.9"/>
+          <circle cx="100" cy="170" r="5" fill="#cf3f3a" opacity="0.9"/>
           <!-- Pulse effect on one -->
-          <circle cx="40" cy="40" r="10" fill="none" stroke="#00e5a0" stroke-width="1.5" opacity="0.4">
+          <circle cx="40" cy="40" r="10" fill="none" stroke="#12946b" stroke-width="1.5" opacity="0.4">
             <animate attributeName="r" from="5" to="18" dur="2s" repeatCount="indefinite"/>
             <animate attributeName="opacity" from="0.6" to="0" dur="2s" repeatCount="indefinite"/>
           </circle>
           <!-- Unit marker -->
           <rect x="148" y="88" width="24" height="24" rx="5" fill="var(--brand-blue)" opacity="0.9"/>
           <text x="160" y="104" text-anchor="middle" fill="white" font-size="12">+</text>
-          <text x="160" y="125" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="8">UBS</text>
+          <text x="160" y="125" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="9">UBS</text>
         </svg>
         <div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-          <div style="background:rgba(0,229,160,0.1);border:1px solid rgba(0,229,160,0.2);border-radius:8px;padding:10px;text-align:center;">
-            <div style="font-family:Syne,sans-serif;font-size:20px;font-weight:800;color:#00e5a0;">112.766</div>
-            <div style="font-size:10px;color:var(--text-muted);">Total de Cidadãos</div>
+          <div style="background:rgba(18,148,107,0.1);border:1px solid rgba(18,148,107,0.2);border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:20px;font-weight:800;color:#12946b;">112.766</div>
+            <div style="font-size:12px;color:var(--text-muted);">Total de Cidadãos</div>
           </div>
-          <div style="background:rgba(41,182,246,0.1);border:1px solid rgba(41,182,246,0.2);border-radius:8px;padding:10px;text-align:center;">
-            <div style="font-family:Syne,sans-serif;font-size:20px;font-weight:800;color:#29b6f6;">85,33%</div>
-            <div style="font-size:10px;color:var(--text-muted);">% Alcançada</div>
+          <div style="background:rgba(29,111,184,0.1);border:1px solid rgba(29,111,184,0.2);border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:20px;font-weight:800;color:#1d6fb8;">85,33%</div>
+            <div style="font-size:12px;color:var(--text-muted);">% Alcançada</div>
           </div>
         </div>
       </div>
@@ -1253,37 +1322,37 @@
 
   <div class="server-grid">
     <div class="server-card">
-      <div class="server-icon" style="background:rgba(41,182,246,0.1)">🖥️</div>
+      <div class="server-icon" style="background:rgba(29,111,184,0.1)">🖥️</div>
       <h4>e-SUS PEC</h4>
       <p>Instalação, configuração, atualização de versões e monitoramento 24/7 da solução de prontuário eletrônico.</p>
       <div class="status-row"><div class="status-dot"></div> Online e monitorado</div>
     </div>
     <div class="server-card">
-      <div class="server-icon" style="background:rgba(0,229,160,0.1)">💊</div>
+      <div class="server-icon" style="background:rgba(18,148,107,0.1)">💊</div>
       <h4>eSUS AF — Farmácia</h4>
       <p>Gestão e suporte ao sistema de dispensação e controle de medicamentos da rede municipal.</p>
       <div class="status-row"><div class="status-dot"></div> Integrado ao PEC</div>
     </div>
     <div class="server-card">
-      <div class="server-icon" style="background:rgba(245,196,0,0.1)">🗓️</div>
+      <div class="server-icon" style="background:rgba(166,124,0,0.1)">🗓️</div>
       <h4>SISREG</h4>
       <p>Suporte à regulação de consultas e procedimentos especializados, com monitoramento de filas e agendamentos.</p>
       <div class="status-row"><div class="status-dot"></div> Regulação ativa</div>
     </div>
     <div class="server-card">
-      <div class="server-icon" style="background:rgba(255,140,66,0.1)">🔄</div>
+      <div class="server-icon" style="background:rgba(208,101,31,0.1)">🔄</div>
       <h4>RNDS — Envio de Dados</h4>
       <p>Monitoramento em tempo real dos dados enviados para a Rede Nacional de Dados em Saúde: atendimentos, vacinas e procedimentos.</p>
       <div class="status-row"><div class="status-dot"></div> Transmissão ativa</div>
     </div>
     <div class="server-card">
-      <div class="server-icon" style="background:rgba(41,182,246,0.1)">🛡️</div>
+      <div class="server-icon" style="background:rgba(29,111,184,0.1)">🛡️</div>
       <h4>Segurança & Backup</h4>
       <p>Configuração de backups automáticos, segurança de dados em conformidade com a LGPD e monitoramento de intrusões.</p>
       <div class="status-row"><div class="status-dot"></div> Protegido</div>
     </div>
     <div class="server-card">
-      <div class="server-icon" style="background:rgba(0,229,160,0.1)">📞</div>
+      <div class="server-icon" style="background:rgba(18,148,107,0.1)">📞</div>
       <h4>Chamados & Suporte MS</h4>
       <p>Abertura e acompanhamento de chamados junto ao Ministério da Saúde. Resolução ágil de problemas técnicos do e-SUS.</p>
       <div class="status-row"><div class="status-dot"></div> Suporte especializado</div>
@@ -1292,34 +1361,34 @@
 
   <!-- Server status dashboard -->
   <div class="card" style="margin-top:32px;">
-    <div style="font-family:Syne,sans-serif;font-size:14px;font-weight:700;color:var(--brand-cyan);margin-bottom:16px;display:flex;align-items:center;gap:10px;">
+    <div style="font-size:14px;font-weight:700;color:var(--brand-cyan);margin-bottom:16px;display:flex;align-items:center;gap:10px;">
       <div class="status-dot"></div> STATUS DOS SISTEMAS — Tempo Real
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;">
-      <div style="text-align:center;padding:16px;background:rgba(0,229,160,0.05);border:1px solid rgba(0,229,160,0.2);border-radius:12px;">
+      <div style="text-align:center;padding:16px;background:rgba(18,148,107,0.05);border:1px solid rgba(18,148,107,0.2);border-radius:12px;">
         <div style="font-size:24px;margin-bottom:6px;">✅</div>
-        <div style="font-size:11px;color:#00e5a0;font-weight:600;">e-SUS PEC</div>
-        <div style="font-size:10px;color:var(--text-muted);">Operacional</div>
+        <div style="font-size:13px;color:#12946b;font-weight:600;">e-SUS PEC</div>
+        <div style="font-size:12px;color:var(--text-muted);">Operacional</div>
       </div>
-      <div style="text-align:center;padding:16px;background:rgba(0,229,160,0.05);border:1px solid rgba(0,229,160,0.2);border-radius:12px;">
+      <div style="text-align:center;padding:16px;background:rgba(18,148,107,0.05);border:1px solid rgba(18,148,107,0.2);border-radius:12px;">
         <div style="font-size:24px;margin-bottom:6px;">✅</div>
-        <div style="font-size:11px;color:#00e5a0;font-weight:600;">eSUS AF</div>
-        <div style="font-size:10px;color:var(--text-muted);">Operacional</div>
+        <div style="font-size:13px;color:#12946b;font-weight:600;">eSUS AF</div>
+        <div style="font-size:12px;color:var(--text-muted);">Operacional</div>
       </div>
-      <div style="text-align:center;padding:16px;background:rgba(0,229,160,0.05);border:1px solid rgba(0,229,160,0.2);border-radius:12px;">
+      <div style="text-align:center;padding:16px;background:rgba(18,148,107,0.05);border:1px solid rgba(18,148,107,0.2);border-radius:12px;">
         <div style="font-size:24px;margin-bottom:6px;">✅</div>
-        <div style="font-size:11px;color:#00e5a0;font-weight:600;">SISREG</div>
-        <div style="font-size:10px;color:var(--text-muted);">Operacional</div>
+        <div style="font-size:13px;color:#12946b;font-weight:600;">SISREG</div>
+        <div style="font-size:12px;color:var(--text-muted);">Operacional</div>
       </div>
-      <div style="text-align:center;padding:16px;background:rgba(0,229,160,0.05);border:1px solid rgba(0,229,160,0.2);border-radius:12px;">
+      <div style="text-align:center;padding:16px;background:rgba(18,148,107,0.05);border:1px solid rgba(18,148,107,0.2);border-radius:12px;">
         <div style="font-size:24px;margin-bottom:6px;">✅</div>
-        <div style="font-size:11px;color:#00e5a0;font-weight:600;">RNDS</div>
-        <div style="font-size:10px;color:var(--text-muted);">Enviando</div>
+        <div style="font-size:13px;color:#12946b;font-weight:600;">RNDS</div>
+        <div style="font-size:12px;color:var(--text-muted);">Enviando</div>
       </div>
-      <div style="text-align:center;padding:16px;background:rgba(0,229,160,0.05);border:1px solid rgba(0,229,160,0.2);border-radius:12px;">
+      <div style="text-align:center;padding:16px;background:rgba(18,148,107,0.05);border:1px solid rgba(18,148,107,0.2);border-radius:12px;">
         <div style="font-size:24px;margin-bottom:6px;">✅</div>
-        <div style="font-size:11px;color:#00e5a0;font-weight:600;">Backup</div>
-        <div style="font-size:10px;color:var(--text-muted);">Atualizado</div>
+        <div style="font-size:13px;color:#12946b;font-weight:600;">Backup</div>
+        <div style="font-size:12px;color:var(--text-muted);">Atualizado</div>
       </div>
     </div>
   </div>
@@ -1399,44 +1468,44 @@
     </div>
     <!-- Financial chart -->
     <div class="abs-chart">
-      <div style="font-family:Syne,sans-serif;font-size:13px;font-weight:700;color:var(--brand-cyan);margin-bottom:20px;">
+      <div style="font-size:15px;font-weight:700;color:var(--brand-cyan);margin-bottom:20px;">
         📊 IMPACTO DA AUDITORIA — Recuperação de Receita
       </div>
       <div style="margin-bottom:14px;">
         <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
-          <span style="font-size:12px;color:var(--text-muted);">Produção Realizada</span>
-          <span style="font-size:12px;font-weight:600;color:#00e5a0;">100%</span>
+          <span style="font-size:14px;color:var(--text-muted);">Produção Realizada</span>
+          <span style="font-size:14px;font-weight:600;color:#12946b;">100%</span>
         </div>
-        <div style="height:10px;background:rgba(255,255,255,0.06);border-radius:5px;overflow:hidden;">
-          <div style="width:100%;height:100%;background:linear-gradient(90deg,#00e5a0,#29b6f6);border-radius:5px;"></div>
+        <div style="height:10px;background:rgba(29,59,95,0.08);border-radius:5px;overflow:hidden;">
+          <div style="width:100%;height:100%;background:linear-gradient(90deg,#12946b,#1d6fb8);border-radius:5px;"></div>
         </div>
       </div>
       <div style="margin-bottom:14px;">
         <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
-          <span style="font-size:12px;color:var(--text-muted);">Faturado corretamente</span>
-          <span style="font-size:12px;font-weight:600;color:#f5c400;">72%</span>
+          <span style="font-size:14px;color:var(--text-muted);">Faturado corretamente</span>
+          <span style="font-size:14px;font-weight:600;color:#a67c00;">72%</span>
         </div>
-        <div style="height:10px;background:rgba(255,255,255,0.06);border-radius:5px;overflow:hidden;">
-          <div style="width:72%;height:100%;background:linear-gradient(90deg,#f5c400,#ff8c42);border-radius:5px;"></div>
+        <div style="height:10px;background:rgba(29,59,95,0.08);border-radius:5px;overflow:hidden;">
+          <div style="width:72%;height:100%;background:linear-gradient(90deg,#a67c00,#d0651f);border-radius:5px;"></div>
         </div>
       </div>
       <div style="margin-bottom:24px;">
         <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
-          <span style="font-size:12px;color:var(--text-muted);">Perdas identificadas</span>
-          <span style="font-size:12px;font-weight:600;color:#ff5f57;">28%</span>
+          <span style="font-size:14px;color:var(--text-muted);">Perdas identificadas</span>
+          <span style="font-size:14px;font-weight:600;color:#cf3f3a;">28%</span>
         </div>
-        <div style="height:10px;background:rgba(255,255,255,0.06);border-radius:5px;overflow:hidden;">
-          <div style="width:28%;height:100%;background:linear-gradient(90deg,#ff5f57,#ff8c42);border-radius:5px;"></div>
+        <div style="height:10px;background:rgba(29,59,95,0.08);border-radius:5px;overflow:hidden;">
+          <div style="width:28%;height:100%;background:linear-gradient(90deg,#cf3f3a,#d0651f);border-radius:5px;"></div>
         </div>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-        <div style="background:rgba(0,229,160,0.08);border:1px solid rgba(0,229,160,0.2);border-radius:10px;padding:14px;text-align:center;">
-          <div style="font-family:Syne,sans-serif;font-size:22px;font-weight:800;color:#00e5a0;">+28%</div>
-          <div style="font-size:10px;color:var(--text-muted);">Receita recuperada<br>após auditoria</div>
+        <div style="background:rgba(18,148,107,0.08);border:1px solid rgba(18,148,107,0.2);border-radius:10px;padding:14px;text-align:center;">
+          <div style="font-size:22px;font-weight:800;color:#12946b;">+28%</div>
+          <div style="font-size:12px;color:var(--text-muted);">Receita recuperada<br>após auditoria</div>
         </div>
-        <div style="background:rgba(245,196,0,0.08);border:1px solid rgba(245,196,0,0.2);border-radius:10px;padding:14px;text-align:center;">
-          <div style="font-family:Syne,sans-serif;font-size:22px;font-weight:800;color:#f5c400;">100%</div>
-          <div style="font-size:10px;color:var(--text-muted);">Especialistas nos<br>sistemas SUS</div>
+        <div style="background:rgba(166,124,0,0.08);border:1px solid rgba(166,124,0,0.2);border-radius:10px;padding:14px;text-align:center;">
+          <div style="font-size:22px;font-weight:800;color:#a67c00;">100%</div>
+          <div style="font-size:12px;color:var(--text-muted);">Especialistas nos<br>sistemas SUS</div>
         </div>
       </div>
     </div>
@@ -1456,19 +1525,19 @@
   <!-- Absenteismo stats -->
   <div class="stat-cards" style="margin-bottom:40px;">
     <div class="stat-card">
-      <div class="stat-number" style="color:#ff5f57">25%</div>
+      <div class="stat-number" style="color:#cf3f3a">25%</div>
       <div class="stat-desc">Taxa média de absenteísmo no SUS brasileiro (MS)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number" style="color:#f5c400">38%</div>
+      <div class="stat-number" style="color:#a67c00">38%</div>
       <div class="stat-desc">Absenteísmo em consultas especializadas em alguns estados</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number" style="color:#00e5a0">-60%</div>
+      <div class="stat-number" style="color:#12946b">-60%</div>
       <div class="stat-desc">Redução de faltas com uso de mensagens automatizadas</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number" style="color:#29b6f6">8,3%</div>
+      <div class="stat-number" style="color:#1d6fb8">8,3%</div>
       <div class="stat-desc">Absenteísmo quando se usa WhatsApp/SMS — vs 25% sem aviso</div>
     </div>
   </div>
@@ -1476,44 +1545,44 @@
   <div class="two-col reverse">
     <!-- Chart absenteismo -->
     <div class="abs-chart">
-      <div style="font-family:Syne,sans-serif;font-size:13px;font-weight:700;color:var(--brand-cyan);margin-bottom:16px;">
+      <div style="font-size:15px;font-weight:700;color:var(--brand-cyan);margin-bottom:16px;">
         📉 Absenteísmo: Antes x Depois da Automação
       </div>
       <!-- Grouped bar chart SVG -->
       <svg viewBox="0 0 300 160" style="width:100%;margin-bottom:16px;">
         <!-- Grid lines -->
-        <line x1="40" y1="20" x2="40" y2="140" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-        <line x1="40" y1="140" x2="290" y2="140" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-        <line x1="40" y1="100" x2="290" y2="100" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3"/>
-        <line x1="40" y1="60" x2="290" y2="60" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3"/>
+        <line x1="40" y1="20" x2="40" y2="140" stroke="rgba(29,59,95,0.1)" stroke-width="1"/>
+        <line x1="40" y1="140" x2="290" y2="140" stroke="rgba(29,59,95,0.1)" stroke-width="1"/>
+        <line x1="40" y1="100" x2="290" y2="100" stroke="rgba(29,59,95,0.08)" stroke-width="1" stroke-dasharray="3"/>
+        <line x1="40" y1="60" x2="290" y2="60" stroke="rgba(29,59,95,0.08)" stroke-width="1" stroke-dasharray="3"/>
         <!-- Y labels -->
-        <text x="35" y="143" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="8">0%</text>
-        <text x="35" y="103" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="8">25%</text>
-        <text x="35" y="63" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="8">50%</text>
+        <text x="35" y="143" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="9">0%</text>
+        <text x="35" y="103" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="9">25%</text>
+        <text x="35" y="63" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="9">50%</text>
         <!-- Bars: Sem automação (red) vs Com automação (green) -->
         <!-- UBS Geral -->
-        <rect x="55" y="90" width="16" height="50" rx="3" fill="#ff5f57" opacity="0.8"/>
-        <rect x="73" y="107" width="16" height="33" rx="3" fill="#00e5a0" opacity="0.8"/>
+        <rect x="55" y="90" width="16" height="50" rx="3" fill="#cf3f3a" opacity="0.8"/>
+        <rect x="73" y="107" width="16" height="33" rx="3" fill="#12946b" opacity="0.8"/>
         <!-- Especialidades -->
-        <rect x="115" y="55" width="16" height="85" rx="3" fill="#ff5f57" opacity="0.8"/>
-        <rect x="133" y="95" width="16" height="45" rx="3" fill="#00e5a0" opacity="0.8"/>
+        <rect x="115" y="55" width="16" height="85" rx="3" fill="#cf3f3a" opacity="0.8"/>
+        <rect x="133" y="95" width="16" height="45" rx="3" fill="#12946b" opacity="0.8"/>
         <!-- Psicologia -->
-        <rect x="175" y="61" width="16" height="79" rx="3" fill="#ff5f57" opacity="0.8"/>
-        <rect x="193" y="105" width="16" height="35" rx="3" fill="#00e5a0" opacity="0.8"/>
+        <rect x="175" y="61" width="16" height="79" rx="3" fill="#cf3f3a" opacity="0.8"/>
+        <rect x="193" y="105" width="16" height="35" rx="3" fill="#12946b" opacity="0.8"/>
         <!-- Nutrição -->
-        <rect x="235" y="51" width="16" height="89" rx="3" fill="#ff5f57" opacity="0.8"/>
-        <rect x="253" y="102" width="16" height="38" rx="3" fill="#00e5a0" opacity="0.8"/>
+        <rect x="235" y="51" width="16" height="89" rx="3" fill="#cf3f3a" opacity="0.8"/>
+        <rect x="253" y="102" width="16" height="38" rx="3" fill="#12946b" opacity="0.8"/>
         <!-- X labels -->
-        <text x="72" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="7">UBS Geral</text>
-        <text x="132" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="7">Especialid.</text>
-        <text x="192" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="7">Psicologia</text>
-        <text x="252" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="7">Nutrição</text>
+        <text x="72" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="8">UBS Geral</text>
+        <text x="132" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="8">Especialid.</text>
+        <text x="192" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="8">Psicologia</text>
+        <text x="252" y="155" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="8">Nutrição</text>
       </svg>
-      <div style="display:flex;gap:20px;font-size:11px;">
-        <span style="display:flex;align-items:center;gap:6px;color:var(--text-muted)"><span style="width:12px;height:12px;background:#ff5f57;border-radius:2px;display:inline-block;"></span>Sem automação</span>
-        <span style="display:flex;align-items:center;gap:6px;color:var(--text-muted)"><span style="width:12px;height:12px;background:#00e5a0;border-radius:2px;display:inline-block;"></span>Com mensagens automáticas</span>
+      <div style="display:flex;gap:20px;font-size:13px;">
+        <span style="display:flex;align-items:center;gap:6px;color:var(--text-muted)"><span style="width:12px;height:12px;background:#cf3f3a;border-radius:2px;display:inline-block;"></span>Sem automação</span>
+        <span style="display:flex;align-items:center;gap:6px;color:var(--text-muted)"><span style="width:12px;height:12px;background:#12946b;border-radius:2px;display:inline-block;"></span>Com mensagens automáticas</span>
       </div>
-      <div style="margin-top:14px;padding:12px;background:rgba(0,229,160,0.06);border:1px solid rgba(0,229,160,0.2);border-radius:10px;font-size:12px;color:var(--text-muted);line-height:1.6;">
+      <div style="margin-top:14px;padding:12px;background:rgba(18,148,107,0.06);border:1px solid rgba(18,148,107,0.2);border-radius:10px;font-size:14px;color:var(--text-muted);line-height:1.6;">
         📌 Fontes: Ministério da Saúde | COSEMS-SP | Revista Medscape Brasil 2023
       </div>
     </div>
@@ -1635,41 +1704,41 @@
       </div>
       <div class="dashboard-body">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
-          <div style="background:rgba(0,229,160,0.08);border:1px solid rgba(0,229,160,0.2);border-radius:10px;padding:14px;">
-            <div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:0.06em;">Repasse Federal</div>
-            <div style="font-family:Syne,sans-serif;font-size:20px;font-weight:800;color:#00e5a0;">R$ 4,2M</div>
-            <div style="font-size:10px;color:#00e5a0;">↑ 18% vs ano anterior</div>
+          <div style="background:rgba(18,148,107,0.08);border:1px solid rgba(18,148,107,0.2);border-radius:10px;padding:14px;">
+            <div style="font-size:12px;color:var(--text-muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:0.06em;">Repasse Federal</div>
+            <div style="font-size:20px;font-weight:800;color:#12946b;">R$ 4,2M</div>
+            <div style="font-size:12px;color:#12946b;">↑ 18% vs ano anterior</div>
           </div>
-          <div style="background:rgba(41,182,246,0.08);border:1px solid rgba(41,182,246,0.2);border-radius:10px;padding:14px;">
-            <div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:0.06em;">Contrapartida Municipal</div>
-            <div style="font-family:Syne,sans-serif;font-size:20px;font-weight:800;color:#29b6f6;">R$ 1,8M</div>
-            <div style="font-size:10px;color:#29b6f6;">15% da Receita Líquida</div>
+          <div style="background:rgba(29,111,184,0.08);border:1px solid rgba(29,111,184,0.2);border-radius:10px;padding:14px;">
+            <div style="font-size:12px;color:var(--text-muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:0.06em;">Contrapartida Municipal</div>
+            <div style="font-size:20px;font-weight:800;color:#1d6fb8;">R$ 1,8M</div>
+            <div style="font-size:12px;color:#1d6fb8;">15% da Receita Líquida</div>
           </div>
         </div>
         <div class="bar-chart">
           <div class="bar-chart-title">Execução por Bloco de Financiamento</div>
           <div class="bar-row">
-            <div class="bar-label" style="width:60px;font-size:10px;">Atenção Básica</div>
-            <div class="bar-track"><div class="bar-fill" style="width:88%;background:linear-gradient(90deg,#29b6f6,#00e5a0)"></div></div>
+            <div class="bar-label" style="width:60px;font-size:12px;">Atenção Básica</div>
+            <div class="bar-track"><div class="bar-fill" style="width:88%;background:linear-gradient(90deg,#1d6fb8,#12946b)"></div></div>
             <div class="bar-pct">88%</div>
           </div>
           <div class="bar-row">
-            <div class="bar-label" style="width:60px;font-size:10px;">MAC</div>
-            <div class="bar-track"><div class="bar-fill" style="width:74%;background:linear-gradient(90deg,#f5c400,#ff8c42)"></div></div>
+            <div class="bar-label" style="width:60px;font-size:12px;">MAC</div>
+            <div class="bar-track"><div class="bar-fill" style="width:74%;background:linear-gradient(90deg,#a67c00,#d0651f)"></div></div>
             <div class="bar-pct">74%</div>
           </div>
           <div class="bar-row">
-            <div class="bar-label" style="width:60px;font-size:10px;">Vigilância</div>
-            <div class="bar-track"><div class="bar-fill" style="width:95%;background:linear-gradient(90deg,#00e5a0,#29b6f6)"></div></div>
+            <div class="bar-label" style="width:60px;font-size:12px;">Vigilância</div>
+            <div class="bar-track"><div class="bar-fill" style="width:95%;background:linear-gradient(90deg,#12946b,#1d6fb8)"></div></div>
             <div class="bar-pct">95%</div>
           </div>
           <div class="bar-row">
-            <div class="bar-label" style="width:60px;font-size:10px;">Farmácia</div>
-            <div class="bar-track"><div class="bar-fill" style="width:81%;background:linear-gradient(90deg,#29b6f6,#0a6fc2)"></div></div>
+            <div class="bar-label" style="width:60px;font-size:12px;">Farmácia</div>
+            <div class="bar-track"><div class="bar-fill" style="width:81%;background:linear-gradient(90deg,#1d6fb8,#0a6fc2)"></div></div>
             <div class="bar-pct">81%</div>
           </div>
         </div>
-        <div style="margin-top:12px;padding:10px;background:rgba(245,196,0,0.06);border:1px solid rgba(245,196,0,0.15);border-radius:8px;font-size:11px;color:var(--text-muted);">
+        <div style="margin-top:12px;padding:10px;background:rgba(166,124,0,0.06);border:1px solid rgba(166,124,0,0.15);border-radius:8px;font-size:13px;color:var(--text-muted);">
           ⚡ Integração com SIOPS · FNS · e-FUNDO · FPO em tempo real
         </div>
       </div>
@@ -1694,26 +1763,26 @@
     <!-- Telemedicina stats -->
     <div class="stat-cards" style="margin-bottom:40px;">
       <div class="stat-card">
-        <div class="stat-number" style="color:#29b6f6">+53%</div>
+        <div class="stat-number" style="color:#1d6fb8">+53%</div>
         <div class="stat-desc">Crescimento nos agendamentos por telemedicina no Brasil de 2023 para 2024 (Doctoralia)</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number" style="color:#00e5a0">R$ 6,2bi</div>
+        <div class="stat-number" style="color:#12946b">R$ 6,2bi</div>
         <div class="stat-desc">Mercado de telemedicina no Brasil em 2023, com previsão de crescer 15% ao ano (ABRAMED)</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number" style="color:#f5c400">42%</div>
+        <div class="stat-number" style="color:#a67c00">42%</div>
         <div class="stat-desc">Da população que buscou atendimento médico durante a pandemia usou telemedicina</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number" style="color:#ff8c42">-30%</div>
+        <div class="stat-number" style="color:#d0651f">-30%</div>
         <div class="stat-desc">Redução nos custos hospitalares com diagnósticos remotos e triagem digital</div>
       </div>
     </div>
 
     <div class="two-col">
       <div>
-        <div style="font-size:14px;font-weight:600;color:var(--brand-gold);margin-bottom:16px;font-family:Syne,sans-serif;">O QUE OFERECEMOS</div>
+        <div style="font-size:14px;font-weight:600;color:var(--brand-gold);margin-bottom:16px;">O QUE OFERECEMOS</div>
         <ul class="feature-list">
           <li>Triagem digital via link ou QR Code: o paciente preenche ficha clínica e a IA realiza pré-classificação de risco.</li>
           <li>Direcionamento automático para enfermeiro ou médico em sala virtual — sem deslocamento.</li>
@@ -1739,47 +1808,47 @@
         </div>
         <div class="dashboard-body">
           <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:14px;">
-            <div style="background:rgba(41,182,246,0.08);border:1px solid rgba(41,182,246,0.2);border-radius:8px;padding:10px;text-align:center;">
-              <div style="font-family:Syne,sans-serif;font-size:18px;font-weight:800;color:#29b6f6;">247</div>
-              <div style="font-size:9px;color:var(--text-muted);">Consultas hoje</div>
+            <div style="background:rgba(29,111,184,0.08);border:1px solid rgba(29,111,184,0.2);border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#1d6fb8;">247</div>
+              <div style="font-size:11px;color:var(--text-muted);">Consultas hoje</div>
             </div>
-            <div style="background:rgba(0,229,160,0.08);border:1px solid rgba(0,229,160,0.2);border-radius:8px;padding:10px;text-align:center;">
-              <div style="font-family:Syne,sans-serif;font-size:18px;font-weight:800;color:#00e5a0;">8 min</div>
-              <div style="font-size:9px;color:var(--text-muted);">Tempo médio espera</div>
+            <div style="background:rgba(18,148,107,0.08);border:1px solid rgba(18,148,107,0.2);border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#12946b;">8 min</div>
+              <div style="font-size:11px;color:var(--text-muted);">Tempo médio espera</div>
             </div>
-            <div style="background:rgba(245,196,0,0.08);border:1px solid rgba(245,196,0,0.2);border-radius:8px;padding:10px;text-align:center;">
-              <div style="font-family:Syne,sans-serif;font-size:18px;font-weight:800;color:#f5c400;">94%</div>
-              <div style="font-size:9px;color:var(--text-muted);">Satisfação</div>
+            <div style="background:rgba(166,124,0,0.08);border:1px solid rgba(166,124,0,0.2);border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#a67c00;">94%</div>
+              <div style="font-size:11px;color:var(--text-muted);">Satisfação</div>
             </div>
           </div>
           <!-- Atendimentos por classificação -->
           <div class="bar-chart">
             <div class="bar-chart-title">Classificação de Risco (IA)</div>
             <div class="bar-row">
-              <div class="bar-label" style="width:55px;font-size:10px;color:#00e5a0;">🟢 Baixo</div>
-              <div class="bar-track"><div class="bar-fill" style="width:68%;background:#00e5a0;opacity:0.7"></div></div>
-              <div class="bar-pct" style="color:#00e5a0;">68%</div>
+              <div class="bar-label" style="width:55px;font-size:12px;color:#12946b;">🟢 Baixo</div>
+              <div class="bar-track"><div class="bar-fill" style="width:68%;background:#12946b;opacity:0.7"></div></div>
+              <div class="bar-pct" style="color:#12946b;">68%</div>
             </div>
             <div class="bar-row">
-              <div class="bar-label" style="width:55px;font-size:10px;color:#f5c400;">🟡 Médio</div>
-              <div class="bar-track"><div class="bar-fill" style="width:24%;background:#f5c400;opacity:0.7"></div></div>
-              <div class="bar-pct" style="color:#f5c400;">24%</div>
+              <div class="bar-label" style="width:55px;font-size:12px;color:#a67c00;">🟡 Médio</div>
+              <div class="bar-track"><div class="bar-fill" style="width:24%;background:#a67c00;opacity:0.7"></div></div>
+              <div class="bar-pct" style="color:#a67c00;">24%</div>
             </div>
             <div class="bar-row">
-              <div class="bar-label" style="width:55px;font-size:10px;color:#ff5f57;">🔴 Alto</div>
-              <div class="bar-track"><div class="bar-fill" style="width:8%;background:#ff5f57;opacity:0.7"></div></div>
-              <div class="bar-pct" style="color:#ff5f57;">8%</div>
+              <div class="bar-label" style="width:55px;font-size:12px;color:#cf3f3a;">🔴 Alto</div>
+              <div class="bar-track"><div class="bar-fill" style="width:8%;background:#cf3f3a;opacity:0.7"></div></div>
+              <div class="bar-pct" style="color:#cf3f3a;">8%</div>
             </div>
           </div>
-          <div style="margin-top:12px;padding:10px;background:rgba(0,229,160,0.05);border:1px solid rgba(0,229,160,0.15);border-radius:8px;font-size:11px;color:var(--text-muted);">
+          <div style="margin-top:12px;padding:10px;background:rgba(18,148,107,0.05);border:1px solid rgba(18,148,107,0.15);border-radius:8px;font-size:13px;color:var(--text-muted);">
             🏥 Casos classificados como alto risco são redirecionados automaticamente à UPA mais próxima
           </div>
         </div>
       </div>
     </div>
 
-    <div style="margin-top:32px;padding:24px;background:rgba(10,111,194,0.1);border:1px solid rgba(41,182,246,0.2);border-radius:16px;">
-      <div style="font-family:Syne,sans-serif;font-size:16px;font-weight:700;color:var(--brand-cyan);margin-bottom:10px;">💡 Por que a Telemedicina é Estratégica para o SUS?</div>
+    <div style="margin-top:32px;padding:24px;background:rgba(10,111,194,0.1);border:1px solid rgba(29,111,184,0.2);border-radius:16px;">
+      <div style="font-size:16px;font-weight:700;color:var(--brand-cyan);margin-bottom:10px;">💡 Por que a Telemedicina é Estratégica para o SUS?</div>
       <p style="font-size:14px;color:var(--text-muted);line-height:1.7;">
         O Brasil tem distribuição médica extremamente desigual: o Distrito Federal possui 6,3 médicos por mil habitantes, enquanto o Maranhão tem apenas 1,3. A telemedicina rompe essas barreiras geográficas, permitindo que municípios distantes de grandes centros tenham acesso a especialistas. O mercado de telemedicina na América Latina deve atingir US$ 3,48 bilhões em 2025. O governo federal prevê investimento de R$ 150 milhões em telemedicina até 2026, sinalizando que essa é uma prioridade estratégica nacional.
       </p>
@@ -1791,7 +1860,7 @@
 <footer>
   <div class="footer-logo">UP GESTÃO EM SAÚDE</div>
   <p style="margin-top:8px;">Tecnologia, Inteligência e Compromisso com a Saúde Pública</p>
-  <p style="margin-top:6px;font-size:13px;">Soluções completas para gestores municipais que buscam excelência em indicadores, eficiência financeira e melhores resultados para a população.</p>
+  <p style="margin-top:6px;font-size:15px;">Soluções completas para gestores municipais que buscam excelência em indicadores, eficiência financeira e melhores resultados para a população.</p>
   <div class="footer-tags">
     <span class="tag">Atenção Primária</span>
     <span class="tag">Atenção Especializada</span>
@@ -1802,7 +1871,7 @@
     <span class="tag">RNDS</span>
     <span class="tag gold">LGPD</span>
   </div>
-  <p style="margin-top:32px;font-size:12px;color:rgba(144,184,216,0.5);">© 2025 UP Gestão em Saúde · Portfólio de Serviços</p>
+  <p style="margin-top:32px;font-size:14px;color:#556274;">© 2025 UP Gestão em Saúde · Portfólio de Serviços</p>
 </footer>
 
 </body>
